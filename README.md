@@ -45,7 +45,7 @@ with exact solution u_α(x) = x^α (1 − x), for α = 4/3 and α = 10. For α =
 ## How to run
 Open MATLAB in the repository folder and run the script you are interested in, for example `main_adaptive_P2`.
 
-`report.pdf` (in Italian) contains the full theoretical discussion (Sobolev regularity, expected rates and results).
+`progetto_PDE.pdf` (in Italian) contains the full theoretical discussion (Sobolev regularity, expected rates and results).
 
 ### Italian Version
 
@@ -94,4 +94,4 @@ con soluzione esatta u_α(x) = x^α (1 − x), per α = 4/3 e α = 10. Per α = 
 ## Come eseguire
 Apri MATLAB nella cartella del repository e lancia lo script che ti interessa, ad esempio `main_adaptive_P2`.
 
-`relazione.pdf` contiene la trattazione teorica completa (regolarità Sobolev, ordini attesi e risultati).
+`progetto_PDE.pdf` contiene la trattazione teorica completa (regolarità Sobolev, ordini attesi e risultati).
